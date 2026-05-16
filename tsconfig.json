@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@components/*": ["./src/components/*"],
+      "@components": ["./src/components/index.ts"],
+      "@pages/*": ["./src/pages/*"],
+      "@pages": ["./src/pages/index.ts"],
+      "@services/*": ["./src/services/*"],
+      "@services": ["./src/services/index.ts"],
+      "@data/*": ["./src/data/*"],
+      "@data": ["./src/data/index.ts"],
+      "@hooks/*": ["./src/hooks/*"],
+      "@hooks": ["./src/hooks/index.ts"],
+      "@types/*": ["./src/types/*"],
+      "@types": ["./src/types/index.ts"],
+      "@styles/*": ["./src/styles/*"],
+      "@styles": ["./src/styles/index.ts"],
+      "@context/*": ["./src/context/*"],
+      "@context": ["./src/context/index.ts"]
+    }
+  },
+  "include": ["src", "__tests__"]
+}
